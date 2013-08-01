@@ -1,0 +1,39 @@
+= caNl-c Releases =
+
+
+== Post-EMI releases  ==
+
+=== caNl-c 2.1.2-1 ===
+
+{|
+|Date
+|1 Aug 2013
+|-
+|Tag
+|<tt>emi-canl-c_R_2_1_2_1</tt>
+|-
+|Build
+|
+|-
+|Tests
+|
+|-
+|Repository
+|
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-canl-c_R_2_1_2_1.txt
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a hotfix for a bug whereby the type of proxy to sign whas erroneously hard-coded to a single value for different types of proxies, most importantly affecting RFC proxies.<BR>
+'''Installation and configuration:'''<BR>
+There is no installation, the packages will be brought in by a depending application. That also covers the upgrade from caNl 1.x to 2.x. As soon as the depending application introduces a dependence on caNl v. 2, it will be pulled automatically.<BR>
+'''Known issues:'''<BR>
+N/A
+|-
+|Bugs resolved
+|https://github.com/CESNET/canl-c/issues/1
+|} 
+
+

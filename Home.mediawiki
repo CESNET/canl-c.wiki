@@ -1,0 +1,3 @@
+Welcome to the canl-c wiki!
+
+[[caNl-c Release Page]]

@@ -1,5 +1,6 @@
 = caNl-c Releases =
 
+This is a release page for caNl-c after the discontinuation of the EMI project. '''Previous''' releases were covered at the EMI [https://twiki.cern.ch/twiki/bin/view/EMI/EMIcaNl#Certification_Test_Results caNl&nbsp;PT's&nbsp;page].
 
 == Post-EMI releases  ==
 

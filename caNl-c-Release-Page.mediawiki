@@ -38,7 +38,7 @@ There is no installation, the packages will be brought in by a depending applica
 N/A
 |-
 |Bugs resolved
-N/A
+|N/A
 |} 
 
 === caNl-c 2.1.2-1 ===

@@ -31,7 +31,7 @@ https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/11/platf
 |-
 |Release notes
 |'''What's new:'''<BR>
-This is a revision addressing packaging issues identified in reviews.<BR>
+This revision contains library dependencies cleanups, warnings fixes, and improved packaging.<BR>
 '''Installation and configuration:'''<BR>
 There is no installation, the packages will be brought in by a depending application. That also covers the upgrade from caNl 1.x to 2.x. As soon as the depending application introduces a dependence on caNl v. 2, it will be pulled automatically.<BR>
 '''Known issues:'''<BR>

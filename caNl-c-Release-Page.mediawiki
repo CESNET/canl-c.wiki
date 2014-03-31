@@ -8,7 +8,7 @@ This is a release page for caNl-c after the discontinuation of the EMI project. 
 
 {|
 |Date
-|17 Jan 2013
+|25 Mar 2014
 |-
 |Tag
 |<tt>emi-canl-c_R_2_1_4_1</tt>

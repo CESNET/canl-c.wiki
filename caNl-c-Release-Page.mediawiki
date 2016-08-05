@@ -39,6 +39,7 @@ There is no installation, the packages will be brought in by a depending applica
 N/A
 |-
 |Bugs resolved
+|https://github.com/CESNET/canl-c/issues/7<BR>
 |?|} 
 
 

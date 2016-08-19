@@ -4,6 +4,47 @@ This is a release page for caNl-c after the discontinuation of the EMI project. 
 
 == Post-EMI releases  ==
 
+=== caNl-c 2.1.7-1 ===
+
+{|
+|Date
+|19 Aug 2016
+|-
+|Tag
+|<tt>emi-canl-c_R_2_1_7_1</tt>
+|-
+|Build
+|https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/
+|-
+|Tests
+|http://scientific.zcu.cz/scatter/reports/report-canl-c_R_2_1_7_1.html
+|-
+|Repository
+|https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=debian-7-x86_64/artifact/build.list<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=debian-8-x86_64/artifact/build.list<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=epel-5-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=epel-5-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=epel-6-i386/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=epel-6-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=epel-7-x86_64/artifact/build.repo<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=ubuntu-12-x86_64/artifact/build.list<BR>
+https://emian.zcu.cz:8443/jenkins/view/release/job/canl-c-build-release/34/platform=ubuntu-14-x86_64/artifact/build.list
+|-
+|Package List
+|http://scientific.zcu.cz/scatter/reports/list-canl-c_R_2_1_7_1.txt
+|-
+|Release notes
+|'''What's new:'''<BR>
+This is a hotfix for proxy DN manipulation vulnerabilities.<BR>
+'''Installation and configuration:'''<BR>
+There is no installation, the packages will be brought in by a depending application. That also covers the upgrade from caNl 1.x to 2.x. As soon as the depending application introduces a dependence on caNl v. 2, it will be pulled automatically.<BR>
+'''Known issues:'''<BR>
+N/A
+|-
+|Bugs resolved
+|https://rt.egi.eu/rt/Ticket/Display.html?id=11476<BR>
+|?|} 
+
 
 === caNl-c 2.1.6-1 ===
 

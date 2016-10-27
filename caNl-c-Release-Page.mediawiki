@@ -43,6 +43,7 @@ N/A
 |-
 |Bugs resolved
 |https://rt.egi.eu/rt/Ticket/Display.html?id=11476<BR>
+https://ggus.eu/index.php?mode=ticket_info&ticket_id=113418
 |?|} 
 
 
